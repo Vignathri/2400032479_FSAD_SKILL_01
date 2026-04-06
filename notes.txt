@@ -1,0 +1,5 @@
+Git Lab Notes:
+- Initialized repository
+- Added files
+- Created branches
+- Merged changes
